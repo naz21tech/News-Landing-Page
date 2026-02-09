@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1440px;
+    margin-left: 120px;
+    font-size: 15px;
+     font-family: "Raleway", sans-serif;
+     font-weight: 300;
+     
+}
+ul{
+display: flex;
+    justify-content:flex-end;
+     gap: 3px;
+}
+li{
+    list-style: none;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.navBar{
+    display: flex;
+    justify-content: space-between;
+    justify-content: baseline;
+    padding-top: 10px;
+   margin-top: 30px;
+   margin-left: 10px;
+}
+.box{
+    display: flex;
+    justify-content: space-between;
+  
+}
+.last{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.top{
+    display: flex;
+}
+.first{
+    display: flex;
+    justify-content: space-around;
+}
+.img {
+height: 40px;
+}
+button{
+    background-color: hsl(5, 85%, 63%);
+    width: 115px;
+    padding: 15px;
+    border: none;
+    font-size: medium;
+  
+
+}
+.new{
+    color: hsl(35, 77%, 62%);
+    margin-top: 25px;
+    font-size: x-large;
+ 
+
+}
+.hydro{
+    background-color: hsl(240, 100%, 5%);
+    color: white;
+    margin-bottom: 20px;
+    width: 50%;
+    margin-left: 30px;
+    padding: 2%;
+ 
+
+}
+.last img{
+height: 9rem;
+margin-right: 30px;
+}
+
+.web img{
+    width: 1050px;
+}
+.PC{
+ margin-left: 15px;
+}
+.laptops{
+    margin-left: 15px;
+}
+.gaming{
+    margin-left: 15px;
+}
+.bright{
+
+    font-size: x-large;
+}
+.section-2{
+    margin-top: 10px;
+}
+p{
+    color:  hsl(236, 13%, 42%);
+}
+
+
+@media all and (max-width: 480px) {
+
+    .first{
+    display: flex;
+    flex-direction: column;
+  
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+}
+.last{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+ 
+}
+
+ }
